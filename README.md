@@ -7,6 +7,9 @@ High Voltage's final project for Parallel & Distributed Computing. Queue It is a
 4. Dolutan, Jose Alfonso E.
 5. Reyes, Joseph Junel V. 
 
+## GITHUB Repository Link
+https://github.com/HighVoltage2426/ParallelAndDistributedComputing_FinalProject
+
 ## Requirements
 
 - Python 3.9 or newer
